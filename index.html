@@ -1,111 +1,133 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Arab femdom</title>
-  <style>
-    body {
-      margin: 0;
-      background: #0b0b0b;
-      color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding-bottom: 40px;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOMINATRIX MAROC 🇲🇦 | فيديوهات</title>
+<meta name="description" content="DOMINATRIX MAROC - موقع خاص بالفيديوهات">
+<style>
+  :root{
+    --bg:#0a1228; --bg2:#101c3d; --card:#131f44; --line:rgba(255,255,255,.08);
+    --yellow:#ffc928; --yellow2:#ffb300; --text:#eef1f8; --muted:#9aa6c4; --tg:#229ed9;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .container{max-width:1100px;margin:0 auto;padding:0 20px}
 
-    header {
-      padding: 25px;
-      border-bottom: 1px solid #292929;
-    }
+  /* Header */
+  .topbar{position:sticky;top:0;z-index:20;background:rgba(10,18,40,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .topbar .container{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--yellow);direction:ltr}
+  .nav a{margin-inline-start:22px;color:var(--muted);font-weight:600;font-size:.95rem;transition:.2s}
+  .nav a:hover{color:var(--yellow)}
 
-    h1 {
-      margin: 0;
-      font-size: 28px;
-    }
+  /* Hero */
+  .hero{text-align:center;padding:56px 0 36px;background:radial-gradient(ellipse at top,var(--bg2),var(--bg) 70%)}
+  .hero h1{font-size:clamp(1.9rem,6vw,3.2rem);font-weight:800;color:var(--yellow);direction:ltr;letter-spacing:1px}
+  .hero p{color:var(--muted);margin-top:10px;font-size:1.05rem}
 
-    .container {
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
+  /* Telegram box (معزولة) */
+  .tg-box{margin:10px auto 0;max-width:720px;background:linear-gradient(135deg,#12305a,#0f2447);border:1px solid rgba(34,158,217,.45);border-radius:18px;padding:26px 22px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  .tg-box h2{font-size:1.25rem;margin-bottom:6px}
+  .tg-box p{color:var(--muted);margin-bottom:18px;font-size:.98rem}
+  .btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font-family:inherit;font-weight:700;font-size:1rem;padding:13px 28px;border-radius:999px;transition:.2s}
+  .btn-tg{background:var(--tg);color:#fff}
+  .btn-tg:hover{filter:brightness(1.1);transform:translateY(-1px)}
 
-    /* عنوان قسم الفيديو */
-    .video-title {
-      font-size: 22px;
-      margin-top: 25px;
-      margin-bottom: -15px;
-      color: #e0e0e0;
-      font-weight: bold;
-    }
+  /* Videos */
+  section.videos{padding:44px 0 56px}
+  .section-title{font-size:1.4rem;font-weight:800;margin-bottom:22px;display:flex;align-items:center;gap:10px}
+  .section-title::before{content:"";width:5px;height:24px;background:var(--yellow);border-radius:3px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.25s}
+  .card:hover{transform:translateY(-3px);border-color:rgba(255,201,40,.4)}
+  .player{position:relative;aspect-ratio:16/9;background:#000}
+  .player video{width:100%;height:100%;object-fit:contain;display:none;background:#000}
+  .cover{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:linear-gradient(160deg,#0e1a3a,#050a18)}
+  .btn-play{background:linear-gradient(135deg,var(--yellow),var(--yellow2));color:#10183a;display:inline-flex;padding:12px 26px}
+  .btn-play:hover{transform:scale(1.04)}
+  .meta{padding:14px 16px}
+  .meta h3{font-size:1.02rem}
+  .meta span{color:var(--muted);font-size:.85rem}
 
-    /* قسم الفيديو */
-    .video-container {
-      margin-top: 30px;
-      position: relative;
-      width: 100%;
-      padding-top: 56.25%; /* نسبة العرض للإرتفاع 16:9 */
-      border-radius: 12px;
-      overflow: hidden;
-      border: 1px solid #333;
-      background: #000;
-    }
+  footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:.88rem;padding:26px 12px}
 
-    .video-container iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    .x-link {
-      display: inline-block;
-      margin-top: 30px;
-      padding: 14px 28px;
-      background: #181818;
-      border: 1px solid #444;
-      border-radius: 10px;
-      color: white;
-      text-decoration: none;
-      font-size: 17px;
-      transition: background 0.3s, border-color 0.3s;
-    }
-
-    .x-link:hover {
-      background: #292929;
-      border-color: white;
-    }
-  </style>
+  @media(max-width:520px){.nav a{margin-inline-start:14px;font-size:.88rem}}
+</style>
 </head>
 <body>
 
-  <header>
-    <h1>Arab femdom</h1>
-  </header>
-
+<header class="topbar">
   <div class="container">
-    <!-- عنوان الفيديو المترجم -->
-    <h2 class="video-title">فيديو مترجم</h2>
-
-    <!-- مكان مشغل الفيديو -->
-    <div class="video-container">
-      <iframe src="https://player.mediadelivery.net/embed/783197/863757e7-ad5b-4bbb-93bf-85a6e199e64b?autoplay=false&loop=false&muted=false&preload=true" 
-              loading="lazy" 
-              allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;" 
-              allowfullscreen="true">
-      </iframe>
-    </div>
-
-    <!-- زر رابط منصة X -->
-    <a class="x-link"
-       href="https://x.com/arabmen12"
-       target="_blank"
-       rel="noopener noreferrer">
-      𝕏 حسابي على X
-    </a>
+    <a class="logo" href="#">DOMINATRIX MAROC 🇲🇦</a>
+    <nav class="nav">
+      <a href="#telegram">تيليجرام</a>
+      <a href="#videos">الفيديوهات</a>
+    </nav>
   </div>
+</header>
 
+<div class="hero">
+  <div class="container">
+    <h1>DOMINATRIX MAROC 🇲🇦</h1>
+    <p>موقع خاص بالفيديوهات</p>
+  </div>
+</div>
+
+<!-- خانة تيليجرام معزولة -->
+<div class="container" id="telegram">
+  <div class="tg-box">
+    <h2>انضم إلى قناتنا على تيليجرام</h2>
+    <p>تابع جديد الفيديوهات مباشرة على قناتنا.</p>
+    <a class="btn btn-tg" href="https://t.me/+GKxSXw1hyQVmMDA8" target="_blank" rel="noopener">✈ انضمام إلى تيليجرام</a>
+  </div>
+</div>
+
+<section class="videos" id="videos">
+  <div class="container">
+    <h2 class="section-title">الفيديوهات</h2>
+    <div class="grid">
+
+      <article class="card" data-video="video1.mp4">
+        <div class="player">
+          <video controls playsinline preload="none"></video>
+          <div class="cover">
+            <button class="btn btn-play" type="button">▶ Play video</button>
+          </div>
+        </div>
+        <div class="meta"><h3>الفيديو 1</h3><span>DOMINATRIX MAROC</span></div>
+      </article>
+
+      <article class="card" data-video="video2.mp4">
+        <div class="player">
+          <video controls playsinline preload="none"></video>
+          <div class="cover">
+            <button class="btn btn-play" type="button">▶ Play video</button>
+          </div>
+        </div>
+        <div class="meta"><h3>الفيديو 2</h3><span>DOMINATRIX MAROC</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<footer>© DOMINATRIX MAROC 🇲🇦 — جميع الحقوق محفوظة</footer>
+
+<script>
+  // تشغيل الفيديو
+  document.querySelectorAll('.card').forEach(function (card) {
+    var video = card.querySelector('video');
+    card.querySelector('.btn-play').addEventListener('click', function () {
+      video.src = card.dataset.video;   // بدّل video1.mp4 / video2.mp4 بروابط الفيديوهات ديالك
+      video.style.display = 'block';
+      card.querySelector('.cover').style.display = 'none';
+      video.play();
+    });
+  });
+</script>
 </body>
 </html>
+ 
