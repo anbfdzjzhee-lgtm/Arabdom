@@ -40,7 +40,7 @@ main{flex:1;padding:28px 0 56px}
 .back{display:inline-flex;align-items:center;gap:4px;margin-bottom:14px;padding:6px 10px 6px 14px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:15px}
 .back:hover{color:var(--text);border-color:var(--accent)}
 .watch{max-width:920px;margin-inline:auto}.frame{aspect-ratio:16/9;background:#000;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.frame iframe,.frame video{display:block;width:100%;height:100%;border:0;background:#000}
+.frame iframe,.frame video{display:block;width:100%;height:100%;min-height:100%;border:0;background:#000}
 .frame-msg{height:100%;display:grid;place-items:center;padding:20px;text-align:center;color:var(--muted)}
 .watch-title{font-size:22px;font-weight:800;line-height:1.4;margin-top:16px}
 .watch-meta{color:var(--muted);font-size:14px;margin-top:2px}
@@ -73,16 +73,15 @@ const DEMO_MP4="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/fl
 
 /* عوّض العناوين والروابط والصور بروابط فيديوهاتك */
 const VIDEOS=[
-  {title:"فيديو 01",url:"https://player.mediadelivery.net/play/828945/fbe2ba53-2db5-4c35-9233-8fa1964204b5",type:"iframe",thumb:""},
-  {title:"فيديو 02",url:"https://player.mediadelivery.net/play/828945/97202f36-18f7-427f-b94c-e762075f9fed",type:"iframe",thumb:""},
-  {title:"فيديو 03",url:"https://player.mediadelivery.net/play/828945/bb537566-721b-4601-8f77-a49c83055298",type:"iframe",thumb:""},
-  {title:"فيديو 04",url:"https://player.mediadelivery.net/play/828945/249bd08f-ccea-4416-b22c-c7f7d48908d2",type:"iframe",thumb:""},
-  {title:"فيديو 05",url:"https://player.mediadelivery.net/play/828945/b021e3a7-b7c5-4131-9fb6-8e649e2902c3",type:"iframe",thumb:""},
-  {title:"فيديو 06",url:"https://player.mediadelivery.net/play/828945/32b76af0-ff78-4e01-82f3-8839256ef519",type:"iframe",thumb:""},
-  {title:"فيديو 07",url:"https://player.mediadelivery.net/play/828945/69e993b5-aea1-441e-ac0e-7796b5e9bd45",type:"iframe",thumb:""},
+  {title:"فيديو 01",url:"https://iframe.mediadelivery.net/embed/828945/fbe2ba53-2db5-4c35-9233-8fa1964204b5",type:"iframe",thumb:"https://vz-52f546db-c02.b-cdn.net/fbe2ba53-2db5-4c35-9233-8fa1964204b5/thumbnail.jpg"},
+  {title:"فيديو 02",url:"https://iframe.mediadelivery.net/embed/828945/97202f36-18f7-427f-b94c-e762075f9fed",type:"iframe",thumb:"https://vz-52f546db-c02.b-cdn.net/97202f36-18f7-427f-b94c-e762075f9fed/thumbnail.jpg"},
+  {title:"فيديو 03",url:"https://iframe.mediadelivery.net/embed/828945/bb537566-721b-4601-8f77-a49c83055298",type:"iframe",thumb:"https://vz-52f546db-c02.b-cdn.net/bb537566-721b-4601-8f77-a49c83055298/thumbnail.jpg"},
+  {title:"فيديو 04",url:"https://iframe.mediadelivery.net/embed/828945/249bd08f-ccea-4416-b22c-c7f7d48908d2",type:"iframe",thumb:"https://vz-52f546db-c02.b-cdn.net/249bd08f-ccea-4416-b22c-c7f7d48908d2/thumbnail.jpg"},
+  {title:"فيديو 05",url:"https://iframe.mediadelivery.net/embed/828945/b021e3a7-b7c5-4131-9fb6-8e649e2902c3",type:"iframe",thumb:"https://vz-52f546db-c02.b-cdn.net/b021e3a7-b7c5-4131-9fb6-8e649e2902c3/thumbnail.jpg"},
+  {title:"فيديو 06",url:"https://iframe.mediadelivery.net/embed/828945/32b76af0-ff78-4e01-82f3-8839256ef519",type:"iframe",thumb:"https://vz-52f546db-c02.b-cdn.net/32b76af0-ff78-4e01-82f3-8839256ef519/thumbnail_be2f61c6.jpg"},
+  {title:"فيديو 07",url:"https://iframe.mediadelivery.net/embed/828945/69e993b5-aea1-441e-ac0e-7796b5e9bd45",type:"iframe",thumb:"https://vz-52f546db-c02.b-cdn.net/69e993b5-aea1-441e-ac0e-7796b5e9bd45/thumbnail.jpg"},
   {title:"قريباً",url:"",thumb:"",empty:true},
   {title:"قريباً",url:"",thumb:"",empty:true}
-
 ];
 
 const $=s=>document.querySelector(s);
