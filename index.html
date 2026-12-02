@@ -30,6 +30,8 @@ h1,h2,h3,p{margin:0}a{color:inherit;text-decoration:none}img{display:block;max-w
 .ico{display:inline-flex}
 main{flex:1;padding:28px 0 56px}
 .intro{margin-bottom:22px}.intro h1{font-size:28px;font-weight:800;line-height:1.3}.intro p{color:var(--muted);margin-top:4px}
+.ad-banner{width:100%;min-height:90px;margin:18px 0 22px;display:flex;flex-direction:column;justify-content:center;align-items:center;overflow:hidden;border-radius:10px}
+.ad-banner #container-dcbd350b9a38db5e3743dcf3f7cdb020{width:100%;text-align:center}
 .grid{display:grid;gap:14px 12px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
 .video{display:block;min-width:0}.thumb{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--surface-2)}
 .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s}.video:hover .thumb img{transform:scale(1.04)}
@@ -56,6 +58,12 @@ main{flex:1;padding:28px 0 56px}
 <header class="site-header"><div class="container bar" id="bar"></div></header>
 <main class="container" id="view"></main>
 <footer class="site-footer"><div class="container" id="footer"></div></footer>
+
+<!-- الشريط الاجتماعي -->
+<script data-cfasync="false" src="https://brijmohan.org/14/d023d93286f9f35f8d96295520703d9d"></script>
+<!-- النافذة المنبثقة -->
+<script data-cfasync="false" src="https://ahuramazda.org/1/49e59dba94a294156082e840449cbd6b"></script>
+
 <script>
 const SITE={
   name:"MAROC 🇲🇦",
@@ -68,10 +76,6 @@ const SITE={
   supportLabel:"Support"
 };
 
-const DEMO_YT="https://www.youtube.com/watch?v=aqz-KE-bpKQ";
-const DEMO_MP4="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4";
-
-/* عوّض العناوين والروابط والصور بروابط فيديوهاتك */
 const VIDEOS=[
   {title:"فيديو 01",url:"https://iframe.mediadelivery.net/embed/828945/fbe2ba53-2db5-4c35-9233-8fa1964204b5",type:"iframe",thumb:"https://vz-52f546db-c02.b-cdn.net/fbe2ba53-2db5-4c35-9233-8fa1964204b5/thumbnail.jpg"},
   {title:"فيديو 02",url:"https://iframe.mediadelivery.net/embed/828945/97202f36-18f7-427f-b94c-e762075f9fed",type:"iframe",thumb:"https://vz-52f546db-c02.b-cdn.net/97202f36-18f7-427f-b94c-e762075f9fed/thumbnail.jpg"},
@@ -140,7 +144,7 @@ function resolveMedia(v){
 }
 function videoCard(v,vi){
   if(v.empty){
-    return h("div",{class:"video", "aria-label":"قريباً"},
+    return h("div",{class:"video","aria-label":"قريباً"},
       h("div",{class:"thumb"},h("img",{src:placeholder(vi),alt:"",loading:"lazy",decoding:"async",width:640,height:360})),
       h("h3",{text:"قريباً"}));
   }
@@ -150,8 +154,18 @@ function videoCard(v,vi){
 }
 function renderHome(){
   document.title=SITE.name;
+  const banner=h("div",{class:"ad-banner"},
+    h("div",{id:"container-dcbd350b9a38db5e3743dcf3f7cdb020"}),
+    h("script",{
+      async:"",
+      fetchpriority:"high",
+      "data-cfasync":"false",
+      src:"https://brijmohan.org/21/dcbd350b9a38db5e3743dcf3f7cdb020"
+    })
+  );
   $("#view").replaceChildren(
     h("section",{class:"intro"},h("h1",{text:"MAROC 🇲🇦"}),h("p",{text:SITE.tagline})),
+    banner,
     h("div",{class:"grid"},VIDEOS.map(videoCard))
   );
 }
