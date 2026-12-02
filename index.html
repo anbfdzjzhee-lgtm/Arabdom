@@ -42,6 +42,10 @@
       border:1px dashed rgba(255,255,255,.16);border-radius:10px;color:var(--muted);font-size:.8rem}
 
   .ad-live{border:0;min-height:0}
+  .ad-slot{border:0;min-height:0}
+  .ad-slot:empty{display:none}
+  .ad-row{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+  .ad-row .ad{margin:10px 0;max-width:none}
 
   /* الفيديوهات */
   .videos{padding:24px 0 48px}
@@ -84,7 +88,7 @@
     <a class="btn btn-tg" href="https://t.me/+GKxSXw1hyQVmMDA8" target="_blank" rel="noopener">✈ انضمام إلى مجموعة تيليجرام</a>
   </div>
 
-  <!-- إعلان علوي: حط كود الإعلان بلاصة النص -->
+  <!-- إعلان 1 -->
   <div class="ad ad-live">
     <script async fetchpriority="high" data-cfasync="false" src="https://brijmohan.org/21/dcbd350b9a38db5e3743dcf3f7cdb020"></script>
     <div id="container-dcbd350b9a38db5e3743dcf3f7cdb020"></div>
@@ -114,8 +118,18 @@
     </div>
 
     <!-- إعلان سفلي -->
-    <div class="ad"><!-- AD CODE HERE -->مساحة إعلانية</div>
+    <!-- إعلان 2 -->
+    <div class="ad ad-slot"><!-- AD CODE 2 HERE --></div>
+
+    <!-- إعلان 3 و 4 -->
+    <div class="ad-row">
+      <div class="ad ad-slot"><!-- AD CODE 3 HERE --></div>
+      <div class="ad ad-slot"><!-- AD CODE 4 HERE --></div>
+    </div>
   </div>
 </main>
 
 <footer>© DOMINATRIX MAROC 🇲🇦 — جميع الحقوق محفوظة</footer>
+
+</body>
+</html>
